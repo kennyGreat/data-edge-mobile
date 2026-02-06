@@ -1,0 +1,7 @@
+data-edge-mobile/
+├── App.tsx
+├── src/
+│   └── screens/
+│       ├── Dashboard.tsx
+│       └── Subscribe.tsx
+└── README.md
